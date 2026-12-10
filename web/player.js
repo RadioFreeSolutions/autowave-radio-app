@@ -1943,11 +1943,13 @@
   }
 
   // Lyrics on/off is remembered like shuffle: one press, kept across visits until pressed again
-  const LS_LYRICS = 'autowave_radio_lyrics';
-  function rememberLyrics(on) {
+  // New key: older versions wrote 'true' here by accident (name clash with the lyrics cache helper),
+  // so stale values under the old key 'autowave_radio_lyrics' must not reopen the modal.
+  const LS_LYRICS = 'autowave_radio_lyrics_open';
+  function rememberLyricsOpen(on) {
     try { localStorage.setItem(LS_LYRICS, on ? 'true' : 'false'); } catch (e) { /* private mode */ }
   }
-  function lyricsRemembered() {
+  function lyricsOpenRemembered() {
     try { return localStorage.getItem(LS_LYRICS) === 'true'; } catch (e) { return false; }
   }
 
@@ -1955,7 +1957,7 @@
     if (!lyricsOverlay) return;
     lyricsOverlay.classList.remove('hidden');
     lyricsVisible = true;
-    rememberLyrics(true);
+    rememberLyricsOpen(true);
     const track = currentTrackTitle;
     if (track && track !== lyricsCurrentTrack) {
       loadLyricsForTrack(track);
@@ -1991,7 +1993,7 @@
     if (!lyricsOverlay) return;
     lyricsOverlay.classList.add('hidden');
     lyricsVisible = false;
-    rememberLyrics(false);
+    rememberLyricsOpen(false);
     if (audio.paused && !isDrivingModeOpen()) stopSyncAnimation();
   }
 
@@ -3310,7 +3312,7 @@
 
     initLyricsElements();
     // The listener left lyrics on last time: they stay on
-    if (lyricsRemembered()) openLyricsModal();
+    if (lyricsOpenRemembered()) openLyricsModal();
   }
 
   // Run on DOM ready
