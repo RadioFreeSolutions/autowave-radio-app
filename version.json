@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "6.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/RadioFreeSolutions/autowave-radio-app/main/autowave-radio-v6.0.4-release.apk",
-  "releaseNotes": "BYOS custom stations/playlists (JSON/M3U/URL + deep link) and upgraded Lyrics parsing & LRCLIB lookup"
+  "versionCode": 56,
+  "versionName": "6.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/RadioFreeSolutions/autowave-radio-app/main/autowave-radio-v6.0.5-release.apk",
+  "releaseNotes": "Clean stale stations on seed update (SEED_VERSION 17) and include My Stations in All Stations"
 }
