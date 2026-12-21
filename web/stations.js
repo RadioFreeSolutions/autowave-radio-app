@@ -65,167 +65,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "ba3ad919-0516-485c-bce6-b27c4492ab14",
-    "name": "Z100 - New York's #1 Hit Music Station WHTZ",
-    "fullName": "Z100 - New York's #1 Hit Music Station WHTZ",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1469",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1469",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "iheart",
-      "liberal",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 148,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "c76686ca-a8b9-4db9-9839-1470c9599623",
-    "name": "102.7 KIIS FM",
-    "fullName": "102.7 KIIS FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc185",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc185",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 147,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "5984167a-b25e-4eec-a878-ff9253ee0c4a",
-    "name": "KISS UK",
-    "fullName": "KISS UK",
-    "streamUrl": "https://live-kiss.sharp-stream.com/kiss100.mp3",
-    "fallbackUrl": "https://live-kiss.sharp-stream.com/kiss100.mp3",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "bauer radio",
-      "kiss",
-      "kiss fm",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 211,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "960d4bdc-0601-11e8-ae97-npr24program",
-    "name": "NPR 24 Hour Program Stream",
-    "fullName": "NPR 24 Hour Program Stream",
-    "streamUrl": "https://npr-ice.streamguys1.com/live.mp3",
-    "fallbackUrl": "https://npr-ice.streamguys1.com/live.mp3",
-    "favicon": "",
-    "country": "United States",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "news",
-      "talk",
-      "public radio",
-      "npr",
-      "current affairs",
-      "english"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 96,
-    "moods": [
-      "NEWS_COMMUTE"
-    ]
-  },
-  {
-    "id": "1bfae443-4fa5-45ed-92a5-8aecd6a70756",
-    "name": "Greatest Hits Radio",
-    "fullName": "Greatest Hits Radio",
-    "streamUrl": "https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "fallbackUrl": "https://stream-mz.hellorayo.co.uk/net2westmidlands.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 82,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "96200095-0601-11e8-ae97-lbcnewstalk0",
-    "name": "LBC News & Talk",
-    "fullName": "LBC News & Talk",
-    "streamUrl": "https://media-ice.musicradio.com/LBCUKMP3",
-    "fallbackUrl": "https://media-ice.musicradio.com/LBCUKMP3",
-    "favicon": "",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "news",
-      "talk",
-      "lbc",
-      "london",
-      "english"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 128,
-    "moods": [
-      "NEWS_COMMUTE"
-    ]
-  },
-  {
-    "id": "53733e08-7728-40ee-b968-59e71f0281b6",
-    "name": "KISSTORY: Non-Stop Old Skool & Anthems",
-    "fullName": "KISSTORY: Non-Stop Old Skool & Anthems",
-    "streamUrl": "https://live-bauerkiss.sharp-stream.com/kisstory.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
-    "fallbackUrl": "https://live-bauerkiss.sharp-stream.com/kisstory.aac?direct=true&aw_0_1st.playerid=BMUK_Airable&aw_0_1st.skey=6778249992",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "anthems",
-      "bauer radio",
-      "classics",
-      "dance anthems",
-      "dance classics",
-      "england",
-      "europa",
-      "inglaterra"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 89,
-    "moods": [
-      "FUN_ENERGY"
-    ]
-  },
-  {
     "id": "9608ade8-0601-11e8-ae97-smoothradiou",
     "name": "Smooth Radio UK",
     "fullName": "Smooth Radio UK",
@@ -277,35 +116,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "172d8c95-fecd-40b7-af6f-9cdf4e8829e4",
-    "name": "Magic Radio UK",
-    "fullName": "Magic Radio UK",
-    "streamUrl": "https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag",
-    "fallbackUrl": "https://stream-mz.hellorayo.co.uk/magicnational.mp3?direct=true&aw_0_1st.playerid=BMUK_TuneIn&aw_0_1st.skey=7374499933&stationCode=mag",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "00s",
-      "70s",
-      "80s",
-      "90s",
-      "adult",
-      "adult hits",
-      "calm",
-      "classic hits"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 189,
-    "moods": [
-      "POP_HITS",
-      "CALM_CHILL",
-      "LONG_DRIVE"
-    ]
-  },
-  {
     "id": "942218e4-32f2-4131-8a73-e3432a8cf4d0",
     "name": "Absolute Radio",
     "fullName": "Absolute Radio",
@@ -349,46 +159,6 @@ window.AUTOWAVE_STATIONS = [
     "bitrate": 128,
     "moods": [
       "CALM_CHILL"
-    ]
-  },
-  {
-    "id": "9617bbd8-0601-11e8-ae97-52543be04c81",
-    "name": "Radio X",
-    "fullName": "Radio X",
-    "streamUrl": "http://media-the.musicradio.com/RadioXUK",
-    "fallbackUrl": "http://media-the.musicradio.com/RadioXUK",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "indie",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 133,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
-    ]
-  },
-  {
-    "id": "0f8f58d2-07e3-4ddb-af14-918a3e90369a",
-    "name": "Hits Radio UK",
-    "fullName": "Hits Radio UK",
-    "streamUrl": "https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "fallbackUrl": "https://stream-al.hellorayo.co.uk/key.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 88,
-    "moods": [
-      "POP_HITS"
     ]
   },
   {
@@ -537,401 +307,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "e3be401b-96d2-42b2-bbcd-a5d9591941b7",
-    "name": "103.5 KISS FM - WKSC-FM Chicago",
-    "fullName": "103.5 KISS FM - WKSC-FM Chicago",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc849",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc849",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 147,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "76ad00ee-219f-4a47-9403-9d62ba311b6f",
-    "name": "KISS 108 WXKS FM 107.9 Boston",
-    "fullName": "KISS 108 WXKS FM 107.9 Boston",
-    "streamUrl": "http://stream.revma.ihrhls.com/zc1097",
-    "fallbackUrl": "http://stream.revma.ihrhls.com/zc1097",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "hits",
-      "hot adult contemporary",
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 152,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "7b5d8958-1d82-4538-af1b-7db760ba87af",
-    "name": "Q102 - WIOQ-FM 102.1 Philladelphia",
-    "fullName": "Q102 - WIOQ-FM 102.1 Philladelphia",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1997",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1997",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 155,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "58aa2d3d-77be-4b16-bb70-71caf25d810d",
-    "name": "Channel 955",
-    "fullName": "Channel 955",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1145",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1145",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 145,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "c08d22c3-497c-4ced-8de9-fafb7297977f",
-    "name": "Y100 WHYI FM 100.7 Miami",
-    "fullName": "Y100 WHYI FM 100.7 Miami",
-    "streamUrl": "http://stream.revma.ihrhls.com/zc561",
-    "fallbackUrl": "http://stream.revma.ihrhls.com/zc561",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "hits",
-      "hot adult contemporary",
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 111,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "dbeea354-e9ed-43dc-b7e6-e83c1955e5a7",
-    "name": "106.1 KISS FM Seattle",
-    "fullName": "106.1 KISS FM Seattle",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc4257",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc4257",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 147,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "5acefb90-15c1-4ace-b7ed-e595cc907b1e",
-    "name": "93.3 FLZ",
-    "fullName": "93.3 FLZ",
-    "streamUrl": "http://stream.revma.ihrhls.com/zc681",
-    "fallbackUrl": "http://stream.revma.ihrhls.com/zc681",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 154,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "e03dd1dd-49b6-4afd-8579-f18bcb9eeab6",
-    "name": "93.9 WLIT-FM LITE FM",
-    "fullName": "93.9 WLIT-FM LITE FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc853",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc853",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 138,
-    "moods": [
-      "POP_HITS",
-      "CALM_CHILL"
-    ]
-  },
-  {
-    "id": "a5b9da01-b675-4ecc-9e2a-435b00a1b886",
-    "name": "HITS 96.1",
-    "fullName": "HITS 96.1",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1601",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1601",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 153,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "9a05abfa-5013-4a9b-aa21-befce068cbcf",
-    "name": "100.3 KISS FM",
-    "fullName": "100.3 KISS FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1629",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1629",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 150,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "cacf6613-10e5-483f-ba98-17c15bb823b9",
-    "name": "101.9 KISS FM",
-    "fullName": "101.9 KISS FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc4864",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc4864",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 149,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "c3d8d912-fe80-4620-88b8-ea4abd7122c6",
-    "name": "107.5 KISS FM",
-    "fullName": "107.5 KISS FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc2740",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc2740",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 148,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "edf46093-7150-4e7a-81ee-27662665ae56",
-    "name": "96.1 KISS FM",
-    "fullName": "96.1 KISS FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1333",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1333",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 151,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "46e7c646-4581-4af8-9ed5-6810ab42852c",
-    "name": "98.9 KISS-FM",
-    "fullName": "98.9 KISS-FM",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc3387",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc3387",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 153,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "95a0d825-58c3-44b7-8bb0-f304f1b573f1",
-    "name": "96.7 KISS FM - KHFI-FM Austin",
-    "fullName": "96.7 KISS FM - KHFI-FM Austin",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc2173",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc2173",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 149,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "68107adc-b7db-4df1-9af4-271ff8b6fa45",
-    "name": "95.9 KISS FM",
-    "fullName": "95.9 KISS FM",
-    "streamUrl": "https://woodward-radio.streamb.live/SB00132?args=web_01&starttime=1702970697",
-    "fallbackUrl": "https://woodward-radio.streamb.live/SB00132?args=web_01&starttime=1702970697",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "pop dance",
-      "pop music"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 248,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
-    ]
-  },
-  {
-    "id": "690f07e6-1331-4610-b09a-29ac642af0f2",
-    "name": "102.7 KISS FM WEGR Memphis",
-    "fullName": "102.7 KISS FM WEGR Memphis",
-    "streamUrl": "http://stream.revma.ihrhls.com/zc2133",
-    "fallbackUrl": "http://stream.revma.ihrhls.com/zc2133",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "hits",
-      "hot adult contemporary",
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 149,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "a8b79496-59dc-4de2-8d4f-be856b877a77",
-    "name": "103.5 KISSFM Boise",
-    "fullName": "103.5 KISSFM Boise",
-    "streamUrl": "https://live.amperwave.net/direct/townsquare-ksasfmaac-ibc3",
-    "fallbackUrl": "https://live.amperwave.net/direct/townsquare-ksasfmaac-ibc3",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "boise",
-      "commercial",
-      "contemporary hit radio",
-      "contemporary hits radio",
-      "hip hop",
-      "hip-hop",
-      "hiphop",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 143,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
-    ]
-  },
-  {
     "id": "9b3a5084-91ba-4d90-ac06-3e0ba8c50d67",
     "name": "Gold Radio UK",
     "fullName": "Gold Radio UK",
@@ -948,67 +323,6 @@ window.AUTOWAVE_STATIONS = [
     "isHls": false,
     "codec": "MP3",
     "bitrate": 358,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "961796d7-0601-11e8-ae97-52543be04c81",
-    "name": "Radio X Manchester",
-    "fullName": "Radio X Manchester",
-    "streamUrl": "http://media-the.musicradio.com/RadioXManchester",
-    "fallbackUrl": "http://media-the.musicradio.com/RadioXManchester",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 139,
-    "moods": [
-      "ROCK"
-    ]
-  },
-  {
-    "id": "b2ad284d-bef1-4f68-8bbd-14195092ea5f",
-    "name": "Greatest Hits Radio 60s",
-    "fullName": "Greatest Hits Radio 60s",
-    "streamUrl": "https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "fallbackUrl": "https://stream-al.hellorayo.co.uk/ghr60s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "greatest hits"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 92,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "4cb7a690-b0cc-4259-8aac-4674c69da10e",
-    "name": "Greatest Hits Radio 80s",
-    "fullName": "Greatest Hits Radio 80s",
-    "streamUrl": "https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "fallbackUrl": "https://stream-al.hellorayo.co.uk/ghr80s.aac?aw_0_1st.skey=1602676850&direct=true&rp_source=1",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "80s",
-      "greatest hits"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 90,
     "moods": [
       "POP_HITS",
       "LONG_DRIVE"
@@ -1055,28 +369,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "18853cb8-0c81-4bb8-959c-545c115af7d7",
-    "name": "Absolute Radio 10s",
-    "fullName": "Absolute Radio 10s",
-    "streamUrl": "https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=850509090209086",
-    "fallbackUrl": "https://stream-ar.hellorayo.co.uk/absolute10s.aac?direct=true&aw_0_1st.skey=1602676850&aw_0_awz.listenerid=~LSID~&aw_0_1st.platform=~PLATFORM~&aw_0_1st.playerid=~PLAYER_ID~&aw_0_awz.appVers=~APPVERSION~&aw_0_1st.bauer_preroll=~REQUEST_PREROLL~&aw_0_1st.in_car=~IN_CAR~&lat=~LAT~&lon=~LONG~&aw_0_req.userConsentV2=~TCSTRING~&=&&___cb=850509090209086",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "10s",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 90,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
     "id": "19b250fe-9027-4caf-b6ea-33022f0b6392",
     "name": "KISSTORY R&B: The Hottest R&B tracks from KISSTORY",
     "fullName": "KISSTORY R&B: The Hottest R&B tracks from KISSTORY",
@@ -1099,33 +391,6 @@ window.AUTOWAVE_STATIONS = [
     "isHls": false,
     "codec": "AAC",
     "bitrate": 247,
-    "moods": [
-      "FUN_ENERGY"
-    ]
-  },
-  {
-    "id": "abb48ea5-7aaf-460c-bf04-7fe3b7f10bb7",
-    "name": "KISS XTRA: Black Music & Culture",
-    "fullName": "KISS XTRA: Black Music & Culture",
-    "streamUrl": "https://live-bauerkiss.sharp-stream.com/kissfresh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858",
-    "fallbackUrl": "https://live-bauerkiss.sharp-stream.com/kissfresh.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&=&&___cb=60456375243858",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "bauer radio",
-      "contemporary r&b",
-      "dab",
-      "digital radio",
-      "england",
-      "entertainment",
-      "europe",
-      "hip hop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 92,
     "moods": [
       "FUN_ENERGY"
     ]
@@ -1205,159 +470,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "dac6ad1e-cddf-4998-978c-8334804217d3",
-    "name": "102.3 The Beat",
-    "fullName": "102.3 The Beat",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc2169",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc2169",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 129,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "ef7dc083-ea59-471f-a732-f926af05cc30",
-    "name": "96.1 NOW",
-    "fullName": "96.1 NOW",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc2357",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc2357",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 153,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "e820a644-98e4-4961-8349-80e29ae16948",
-    "name": "101.3 WKRD - Rockford's Best Mix",
-    "fullName": "101.3 WKRD - Rockford's Best Mix",
-    "streamUrl": "http://ice24.securenetsystems.net/WRKD",
-    "fallbackUrl": "http://ice24.securenetsystems.net/WRKD",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "00s",
-      "70s",
-      "80s",
-      "90s",
-      "pop",
-      "rock"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 93,
-    "moods": [
-      "POP_HITS",
-      "ROCK",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "61283c1b-46ca-4e34-93fb-625ce3253612",
-    "name": "KC101 - Connecticut's #1 Hit Music Station",
-    "fullName": "KC101 - Connecticut's #1 Hit Music Station",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc457",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc457",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "contemporary hits",
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 153,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "ecdeee4d-d922-45d8-ab21-124e9d8322b5",
-    "name": "94.1 ZBQ - WZBQ - Carrollton/Tuscaloosa, AL",
-    "fullName": "94.1 ZBQ - WZBQ - Carrollton/Tuscaloosa, AL",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc3077",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc3077",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 153,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "db96248d-670c-4f3d-80c2-56c7ad626443",
-    "name": "KVUU My 99.9 Colorado Springs Colorado",
-    "fullName": "KVUU My 99.9 Colorado Springs Colorado",
-    "streamUrl": "http://stream.revma.ihrhls.com/zc361",
-    "fallbackUrl": "http://stream.revma.ihrhls.com/zc361",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 156,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "38078950-2e61-479b-8560-48d59be21f53",
-    "name": "Mix 103.1",
-    "fullName": "Mix 103.1",
-    "streamUrl": "https://ice10.securenetsystems.net/KURR",
-    "fallbackUrl": "https://ice10.securenetsystems.net/KURR",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "pop music"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 109,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "9606ceae-0601-11e8-ae97-52543be04c81",
     "name": "Radio Caroline",
     "fullName": "Radio Caroline",
@@ -1378,60 +490,6 @@ window.AUTOWAVE_STATIONS = [
     "moods": [
       "POP_HITS",
       "ROCK"
-    ]
-  },
-  {
-    "id": "1a8ae079-d15a-4309-9df0-55590df8e3c2",
-    "name": "Radio Caroline Flashback",
-    "fullName": "Radio Caroline Flashback",
-    "streamUrl": "http://sc2.radiocaroline.net:10558/;",
-    "fallbackUrl": "http://sc2.radiocaroline.net:10558/;",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "60s",
-      "70s",
-      "pop",
-      "pop rock"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 349,
-    "moods": [
-      "POP_HITS",
-      "ROCK",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "2982e72e-6e80-4fe3-b119-0f44d8f1f789",
-    "name": "Radio Caroline North (Ross Revenge live broadcasts)",
-    "fullName": "Radio Caroline North (Ross Revenge live broadcasts)",
-    "streamUrl": "http://sc2.radiocaroline.net:8100/;",
-    "fallbackUrl": "http://sc2.radiocaroline.net:8100/;",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "60s",
-      "70s",
-      "80s",
-      "heritage",
-      "nostalgia",
-      "oldies",
-      "pop",
-      "rock"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 371,
-    "moods": [
-      "POP_HITS",
-      "ROCK",
-      "LONG_DRIVE"
     ]
   },
   {
@@ -1491,27 +549,6 @@ window.AUTOWAVE_STATIONS = [
       "ROCK",
       "CALM_CHILL",
       "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "801f1ac1-7cf1-4fe6-befc-cce8a9263d9c",
-    "name": "100hitz - Top 40",
-    "fullName": "100hitz - Top 40",
-    "streamUrl": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
-    "fallbackUrl": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "top 40",
-      "us"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 333,
-    "moods": [
-      "POP_HITS"
     ]
   },
   {
@@ -1748,28 +785,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "96288f00-0601-11e8-ae97-52543be04c81",
-    "name": "Big R Radio - 70s and 80s Pop Mix",
-    "fullName": "Big R Radio - 70s and 80s Pop Mix",
-    "streamUrl": "http://bigrradio.cdnstream1.com/5181_128",
-    "fallbackUrl": "http://bigrradio.cdnstream1.com/5181_128",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "classic hits",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 261,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
     "id": "cd477c35-d625-11e8-a54a-52543be04c81",
     "name": "Miami Beach Radio",
     "fullName": "Miami Beach Radio",
@@ -1789,35 +804,6 @@ window.AUTOWAVE_STATIONS = [
     "bitrate": 184,
     "moods": [
       "POP_HITS"
-    ]
-  },
-  {
-    "id": "c93f9c76-2ad4-464d-bff4-7f46e95f2601",
-    "name": "CLASSIC HITS RADIO 70 80 DiscoFunk ModernSoul Boogie",
-    "fullName": "CLASSIC HITS RADIO 70 80 DiscoFunk ModernSoul Boogie",
-    "streamUrl": "https://radiopanther.radiolebowski.com/play",
-    "fallbackUrl": "https://radiopanther.radiolebowski.com/play",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "1970s",
-      "1980s",
-      "70's",
-      "70s",
-      "70s disco",
-      "80",
-      "80's",
-      "80s"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 183,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY",
-      "LONG_DRIVE"
     ]
   },
   {
@@ -1891,27 +877,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "2bf8ecb6-51ee-4c2d-a9ee-b8753ded0624",
-    "name": "Forth1",
-    "fullName": "Forth1",
-    "streamUrl": "https://stream-al.hellorayo.co.uk/forth1.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined",
-    "fallbackUrl": "https://stream-al.hellorayo.co.uk/forth1.aac?direct=true&aw_0_1st.skey=1602676850&rp_source=1&aw_0_1st.bauer_listenerid=undefined",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "pop music",
-      "popular"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 89,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "b445d099-6958-11ea-b1cf-52543be04c81",
     "name": "TruckersFM",
     "fullName": "TruckersFM",
@@ -1957,48 +922,6 @@ window.AUTOWAVE_STATIONS = [
     "moods": [
       "POP_HITS",
       "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "9628a2d4-0601-11e8-ae97-52543be04c81",
-    "name": "2000 FM - Top 40",
-    "fullName": "2000 FM - Top 40",
-    "streamUrl": "http://bigrradio.cdnstream1.com/5106_128",
-    "fallbackUrl": "http://bigrradio.cdnstream1.com/5106_128",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 261,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "658e103a-ed12-41d7-be75-e3dd6b55902b",
-    "name": "Joy Hits UK",
-    "fullName": "Joy Hits UK",
-    "streamUrl": "http://joyhits.online/joyhitshq.mp3",
-    "fallbackUrl": "http://joyhits.online/joyhitshq.mp3",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "commercial free",
-      "pop",
-      "pop music"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 473,
-    "moods": [
-      "POP_HITS"
     ]
   },
   {
@@ -2101,27 +1024,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "d2c47bae-8c82-4c1d-b8f1-641c7816a455",
-    "name": "WiLD 95.5",
-    "fullName": "WiLD 95.5",
-    "streamUrl": "https://ample.revma.ihrhls.com/zc713/62_1clkf4vaz443602/playlist.m3u8",
-    "fallbackUrl": "https://ample.revma.ihrhls.com/zc713/62_1clkf4vaz443602/playlist.m3u8",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": true,
-    "codec": "AAC",
-    "bitrate": 128,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "f08421c8-c3ec-4419-ab78-bdbec5e71fa3",
     "name": "Radio Euro Disco",
     "fullName": "Radio Euro Disco",
@@ -2140,34 +1042,6 @@ window.AUTOWAVE_STATIONS = [
     "moods": [
       "POP_HITS",
       "FUN_ENERGY"
-    ]
-  },
-  {
-    "id": "34ad4426-32e6-4358-801b-25c7c13bd5bb",
-    "name": "EarGlow Radio",
-    "fullName": "EarGlow Radio",
-    "streamUrl": "https://cast1.asurahosting.com/proxy/earglowr/stream",
-    "fallbackUrl": "https://cast1.asurahosting.com/proxy/earglowr/stream",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "americana",
-      "folk",
-      "indie pop",
-      "indie rock",
-      "pop",
-      "pop rock",
-      "rock",
-      "synth pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 358,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
     ]
   },
   {
@@ -2242,34 +1116,6 @@ window.AUTOWAVE_STATIONS = [
     "moods": [
       "POP_HITS",
       "ROCK"
-    ]
-  },
-  {
-    "id": "2d964e70-1462-46e3-9b33-72bd4f8a5b45",
-    "name": "Newtown Radio",
-    "fullName": "Newtown Radio",
-    "streamUrl": "https://streaming.radio.co/s0d090ee43/listen",
-    "fallbackUrl": "https://streaming.radio.co/s0d090ee43/listen",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "dance",
-      "disco",
-      "electronic",
-      "experimental",
-      "hip-hop",
-      "house",
-      "metal",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 223,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
     ]
   },
   {
@@ -2351,47 +1197,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "cb9e32a8-f9ff-4660-8222-3e1ab7bff2e1",
-    "name": "Alice 95.5",
-    "fullName": "Alice 95.5",
-    "streamUrl": "https://stream.revma.ihrhls.com/zc1269",
-    "fallbackUrl": "https://stream.revma.ihrhls.com/zc1269",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 138,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "339553b3-3e86-466e-b340-d0bd84353122",
-    "name": "Dragon Radio",
-    "fullName": "Dragon Radio",
-    "streamUrl": "https://listen-nation.sharp-stream.com/tcnationdigital.mp3",
-    "fallbackUrl": "https://listen-nation.sharp-stream.com/tcnationdigital.mp3",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 238,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "f2a3a51f-e0cb-4b3a-b7dd-b7bc91f8ee3a",
     "name": "Simulator Radio",
     "fullName": "Simulator Radio",
@@ -2412,33 +1217,6 @@ window.AUTOWAVE_STATIONS = [
     "bitrate": 331,
     "moods": [
       "POP_HITS"
-    ]
-  },
-  {
-    "id": "1844f409-fab3-4f5e-b917-6e27d99d266b",
-    "name": "Radio Northsea UK",
-    "fullName": "Radio Northsea UK",
-    "streamUrl": "https://listentomystream.com:8008/;",
-    "fallbackUrl": "https://listentomystream.com:8008/;",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "60s",
-      "70s",
-      "80s",
-      "90s",
-      "offshore",
-      "pop",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 557,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
     ]
   },
   {
@@ -2470,34 +1248,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "771b2def-3c8d-4a60-86bc-9f4dbd9090f1",
-    "name": "Amazing Radio",
-    "fullName": "Amazing Radio",
-    "streamUrl": "http://amazingradio.stream.laut.fm/amazingradio?t302=2023-11-01_18-04-38&uuid=9dc21e5d-5102-400a-b0a3-acf860947777",
-    "fallbackUrl": "http://amazingradio.stream.laut.fm/amazingradio?t302=2023-11-01_18-04-38&uuid=9dc21e5d-5102-400a-b0a3-acf860947777",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "electronica",
-      "hip hop",
-      "indie",
-      "jazz",
-      "new music",
-      "pop",
-      "rock"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 326,
-    "moods": [
-      "POP_HITS",
-      "ROCK",
-      "FUN_ENERGY"
-    ]
-  },
-  {
     "id": "89199933-8a91-4afb-879f-0c4cd72c769e",
     "name": "Treehouse Radio",
     "fullName": "Treehouse Radio",
@@ -2522,140 +1272,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "5a07c4d7-4dd4-4cec-ae02-3d923c3f73ef",
-    "name": "POP! 93.3",
-    "fullName": "POP! 93.3",
-    "streamUrl": "https://ice10.securenetsystems.net/WBHV",
-    "fallbackUrl": "https://ice10.securenetsystems.net/WBHV",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop music"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 94,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "e2902246-f69a-4c9f-9091-716605e1112b",
-    "name": "KRKO 1380AM 95.3FM",
-    "fullName": "KRKO 1380AM 95.3FM",
-    "streamUrl": "https://www.ophanim.net:8444/s/9400",
-    "fallbackUrl": "https://www.ophanim.net:8444/s/9400",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "hits",
-      "music",
-      "rock"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 346,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
-    ]
-  },
-  {
-    "id": "22256540-0fc5-4dc2-a3ed-de8085377ef7",
-    "name": "Radio Gibraltar Plus",
-    "fullName": "Radio Gibraltar Plus",
-    "streamUrl": "http://s2.myradiostream.com:32910/;",
-    "fallbackUrl": "http://s2.myradiostream.com:32910/;",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "classic hits",
-      "hits",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 433,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "d7ffa49f-ffac-4e62-bfce-7b4964601b67",
-    "name": "KGAY 106.5 Radio Palm Springs, Pride of the Valley",
-    "fullName": "KGAY 106.5 Radio Palm Springs, Pride of the Valley",
-    "streamUrl": "https://ice9.securenetsystems.net/KGAY",
-    "fallbackUrl": "https://ice9.securenetsystems.net/KGAY",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "dance",
-      "electronic",
-      "pop",
-      "vintage"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 96,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
-    ]
-  },
-  {
-    "id": "319001a5-dedc-42b3-8537-25c82ef689b3",
-    "name": "Yes.fm (Toledo,oh) 89.7",
-    "fullName": "Yes.fm (Toledo,oh) 89.7",
-    "streamUrl": "http://ice24.securenetsystems.net/YESFM",
-    "fallbackUrl": "http://ice24.securenetsystems.net/YESFM",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "christian",
-      "hip-hop",
-      "pop",
-      "rock"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 92,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
-    ]
-  },
-  {
-    "id": "6ff1a632-edf1-4d00-ae05-660db1e8e02a",
-    "name": "WDJQ FM 92.5 Alliance, Ohio",
-    "fullName": "WDJQ FM 92.5 Alliance, Ohio",
-    "streamUrl": "http://stream.abacast.net/direct/dapeterson-wdjqfmaac-ibc4",
-    "fallbackUrl": "http://stream.abacast.net/direct/dapeterson-wdjqfmaac-ibc4",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 134,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "5dbecac9-5aba-4158-913f-d134f7ee92ec",
     "name": "DOC Radio: Contemporary Christian Music",
     "fullName": "DOC Radio: Contemporary Christian Music",
@@ -2675,78 +1291,6 @@ window.AUTOWAVE_STATIONS = [
     "bitrate": 1645,
     "moods": [
       "POP_HITS"
-    ]
-  },
-  {
-    "id": "25eb5fbc-2282-4558-bd0a-a85cab10d15d",
-    "name": "KLTG-FM \"The Beach 96.5\" Corpus Christi, TX",
-    "fullName": "KLTG-FM \"The Beach 96.5\" Corpus Christi, TX",
-    "streamUrl": "https://ice42.securenetsystems.net/KLTGFM",
-    "fallbackUrl": "https://ice42.securenetsystems.net/KLTGFM",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "adult top 40",
-      "pop music",
-      "top 40"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 98,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
-    "id": "d08917dc-72da-4f72-b580-821e6a4661d6",
-    "name": "Pop! 93.1 - 95.9 WQYX",
-    "fullName": "Pop! 93.1 - 95.9 WQYX",
-    "streamUrl": "https://ice10.securenetsystems.net/WQYX",
-    "fallbackUrl": "https://ice10.securenetsystems.net/WQYX",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "2000s",
-      "2010s",
-      "2020s",
-      "90s",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 163,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "67bd3b00-512a-4177-913b-2c4524062f3e",
-    "name": "93.1 KATO",
-    "fullName": "93.1 KATO",
-    "streamUrl": "https://ice24.securenetsystems.net/KATO",
-    "fallbackUrl": "https://ice24.securenetsystems.net/KATO",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "80s",
-      "90s",
-      "pop",
-      "pop music",
-      "popular"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 103,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
     ]
   },
   {
@@ -2821,26 +1365,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "643ae915-1d25-467d-9472-d2ffa49df825",
-    "name": "KEOM 88.5 - Mesquite Schools Radio",
-    "fullName": "KEOM 88.5 - Mesquite Schools Radio",
-    "streamUrl": "http://live.amperwave.net/direct/mesquite-keomfmaac-ibc4",
-    "fallbackUrl": "http://live.amperwave.net/direct/mesquite-keomfmaac-ibc4",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 98,
-    "moods": [
-      "POP_HITS"
-    ]
-  },
-  {
     "id": "35fa4258-0bb6-46f8-a315-906f3af37bf4",
     "name": "Love 92.1",
     "fullName": "Love 92.1",
@@ -2870,30 +1394,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "0c717d90-2baf-4c11-89fa-d761756f2488",
-    "name": "KCWU-FM 88.1 The 'Burg",
-    "fullName": "KCWU-FM 88.1 The 'Burg",
-    "streamUrl": "https://live.amperwave.net/direct/kcwu-kcwufmmp3-ibc1",
-    "fallbackUrl": "https://live.amperwave.net/direct/kcwu-kcwufmmp3-ibc1",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "alternative",
-      "country",
-      "indie",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 159,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
-    ]
-  },
-  {
     "id": "6b70865c-17b2-43de-bd1b-f3d23513b8a3",
     "name": "Green Coast Radio",
     "fullName": "Green Coast Radio",
@@ -2915,34 +1415,6 @@ window.AUTOWAVE_STATIONS = [
     "moods": [
       "POP_HITS",
       "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "57e56681-7402-48d6-ab46-01e29497bbca",
-    "name": "StrobeFM",
-    "fullName": "StrobeFM",
-    "streamUrl": "https://icy.strobefm.com/high",
-    "fallbackUrl": "https://icy.strobefm.com/high",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "chr",
-      "dance",
-      "hits",
-      "pop",
-      "popular",
-      "throwbacks",
-      "top 40",
-      "top hits"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 389,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
     ]
   },
   {
@@ -3019,77 +1491,6 @@ window.AUTOWAVE_STATIONS = [
     ]
   },
   {
-    "id": "db4d04f8-f024-4923-9a59-6e727f171e19",
-    "name": "KIXY 94.7 FM - San Angelo",
-    "fullName": "KIXY 94.7 FM - San Angelo",
-    "streamUrl": "https://ice42.securenetsystems.net/KIXY",
-    "fallbackUrl": "https://ice42.securenetsystems.net/KIXY",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "adult contemporary",
-      "hot adult contemporary",
-      "pop music"
-    ],
-    "isHls": false,
-    "codec": "AAC",
-    "bitrate": 75,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "43e8caec-0d61-43ec-b0df-d65f7ce4d4cd",
-    "name": "America's Greatest 80s Hits",
-    "fullName": "America's Greatest 80s Hits",
-    "streamUrl": "https://ais-sa2.cdnstream1.com/2281_128.mp3",
-    "fallbackUrl": "https://ais-sa2.cdnstream1.com/2281_128.mp3",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "80s",
-      "classic hits",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 2154,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "c9f73172-12ce-493b-93be-8b07d8b4ed0e",
-    "name": "Shropshire Live",
-    "fullName": "Shropshire Live",
-    "streamUrl": "http://stream.aiir.com/iahhslxolv3uv",
-    "fallbackUrl": "http://stream.aiir.com/iahhslxolv3uv",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "adult contemporary",
-      "classic hits",
-      "hits",
-      "local radio",
-      "pop"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 261,
-    "moods": [
-      "POP_HITS",
-      "LONG_DRIVE"
-    ]
-  },
-  {
     "id": "074d4810-cd95-4bd4-bec4-8d54fb1cd692",
     "name": "KSPX Sparkx Radio Network",
     "fullName": "KSPX Sparkx Radio Network",
@@ -3115,102 +1516,6 @@ window.AUTOWAVE_STATIONS = [
       "CALM_CHILL",
       "FUN_ENERGY",
       "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "f7d74ba0-f7b1-47c5-99c7-c02c869210c2",
-    "name": "Poze Radio",
-    "fullName": "Poze Radio",
-    "streamUrl": "https://panel.radiocast.net/listen/poze-radio-120/radio.mp3",
-    "fallbackUrl": "https://panel.radiocast.net/listen/poze-radio-120/radio.mp3",
-    "favicon": "",
-    "country": "The United States Of America",
-    "countryCode": "US",
-    "flag": "🇺🇸",
-    "tags": [
-      "pop",
-      "electronic"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 243,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
-    ]
-  },
-  {
-    "id": "4ead8c2a-ac97-4dbf-83d6-1fdb68ef8b0f",
-    "name": "Penistone FM",
-    "fullName": "Penistone FM",
-    "streamUrl": "http://radio.canstream.co.uk:8021/live.mp3",
-    "fallbackUrl": "http://radio.canstream.co.uk:8021/live.mp3",
-    "favicon": "",
-    "country": "The United Kingdom Of Great Britain And Northern Ireland",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "community radio",
-      "pop",
-      "rock",
-      "varied"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 187,
-    "moods": [
-      "POP_HITS",
-      "ROCK"
-    ]
-  },
-  {
-    "id": "new-virgin-radio-uk-01",
-    "name": "Virgin Radio UK",
-    "fullName": "Virgin Radio UK",
-    "streamUrl": "https://radio.virginradio.co.uk/stream",
-    "fallbackUrl": "https://radio.virginradio.co.uk/stream",
-    "favicon": "",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "pop",
-      "rock",
-      "hits",
-      "adult contemporary"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 128,
-    "moods": [
-      "POP_HITS",
-      "ROCK",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "new-capital-dance-03",
-    "name": "Capital Dance UK",
-    "fullName": "Capital Dance UK",
-    "streamUrl": "https://media-ssl.musicradio.com/CapitalDance",
-    "fallbackUrl": "https://media-ssl.musicradio.com/CapitalDance",
-    "favicon": "",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "pop",
-      "dance",
-      "edm",
-      "electronic",
-      "hits"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 128,
-    "moods": [
-      "POP_HITS",
-      "FUN_ENERGY"
     ]
   },
   {
@@ -3256,33 +1561,6 @@ window.AUTOWAVE_STATIONS = [
     "codec": "MP3",
     "bitrate": 128,
     "moods": [
-      "CALM_CHILL",
-      "LONG_DRIVE"
-    ]
-  },
-  {
-    "id": "new-smooth-chill-06",
-    "name": "Smooth Chill UK",
-    "fullName": "Smooth Chill UK",
-    "streamUrl": "https://media-ssl.musicradio.com/SmoothChill",
-    "fallbackUrl": "https://media-ssl.musicradio.com/SmoothChill",
-    "favicon": "",
-    "country": "United Kingdom",
-    "countryCode": "GB",
-    "flag": "🇬🇧",
-    "tags": [
-      "pop",
-      "calm",
-      "chill",
-      "ambient",
-      "relax",
-      "adult contemporary"
-    ],
-    "isHls": false,
-    "codec": "MP3",
-    "bitrate": 128,
-    "moods": [
-      "POP_HITS",
       "CALM_CHILL",
       "LONG_DRIVE"
     ]
