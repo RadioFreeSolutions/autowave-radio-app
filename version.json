@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "6.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/RadioFreeSolutions/autowave-radio-app/main/autowave-radio-v6.0.3-release.apk",
-  "releaseNotes": "Quality audit cut: removed unreliable, silent, mono, news/talk, and low-bitrate stations"
+  "versionCode": 55,
+  "versionName": "6.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/RadioFreeSolutions/autowave-radio-app/main/autowave-radio-v6.0.4-release.apk",
+  "releaseNotes": "BYOS custom stations/playlists (JSON/M3U/URL + deep link) and upgraded Lyrics parsing & LRCLIB lookup"
 }

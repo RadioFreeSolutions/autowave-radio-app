@@ -548,6 +548,20 @@
       if (artist && title) text = artist + ' - ' + title;
       else if (title) text = title;
     }
+    // Broadcaster automation formats (iHeart / NextGen / WideOrbit), mirrored in TrackText.kt
+    if (/\bsong_spot\s*=\s*"T"|\bType\s*=\s*(?:COM|LIN|PRO|JNG|PSA|SWE)\b/i.test(text)) return '';
+    const inner = text.replace(/^StreamTitle\s*=\s*'/i, '').replace(/';?$/, '');
+    const kvArtist = /\bartist\s*=\s*"([^"]+)"/i.exec(inner);
+    const kvTitle = /\btitle\s*=\s*"([^"]+)"/i.exec(inner);
+    const kvText = /\btext\s*=\s*"([^"]+)"/i.exec(inner);
+    if (kvArtist && kvTitle && kvArtist[1].trim() && kvTitle[1].trim()) {
+      text = kvArtist[1].trim() + ' - ' + kvTitle[1].trim();
+    } else if (kvText && kvText[1].trim()) {
+      const sepIdx = inner.indexOf(' - ');
+      const prefix = sepIdx > 0 ? inner.slice(0, sepIdx).trim() : '';
+      text = (prefix && !prefix.includes('=')) ? (prefix + ' - ' + kvText[1].trim()) : kvText[1].trim();
+    }
+    text = text.replace(/\s*\bType\s*=\s*[A-Z0-9]{2,5}\b/gi, ' ');
     text = text.replace(/[\u0000-\u001F\u007F-\u009F­​-‏‪-‮⁠-⁤⁦-⁩﻿�]/g, ' ');
     text = text.replace(/\s+/g, ' ').trim();
     return text.length > TITLE_MAX * 3 ? text.slice(0, TITLE_MAX * 3) : text;
@@ -560,7 +574,9 @@
    */
   function stripAutomationTags(input) {
     let text = String(input || '');
-    text = text.replace(/[,;]?\s*\b[A-Za-z_][A-Za-z0-9_.-]{2,}\s*=\s*(?:"[^"]*"|'[^']*')/g, '').trim();
+    // Handle nested quotes inside URL params like amgArtworkURL="...format("jpeg")"
+    text = text.replace(/[,;]?\s*\b[A-Za-z_][A-Za-z0-9_.-]{2,}\s*=\s*"(?:[^"]|"\w+")*"/g, '').trim();
+    text = text.replace(/[,;]?\s*\b[A-Za-z_][A-Za-z0-9_.-]{2,}\s*=\s*'[^']*'/g, '').trim();
     const tail = /\s[A-Za-z_][A-Za-z0-9_.-]{2,}\s*=\s*["']/.exec(text); // broken quoting: cut the rest
     if (tail) text = text.slice(0, tail.index);
     return text.replace(/(^|\s)[A-Za-z]?"+(?=\s|$)/g, ' ').replace(/\s+/g, ' ').trim();
@@ -600,7 +616,11 @@
     const cleanTitle = normalizeText(q.title) || q.title;
     const urls = [];
     if (q.artist) {
+      const primary = q.artist.split(/\s+(?:feat\.?|ft\.?|featuring|with|x|&|\/|,)\s+|\s*[/&]\s*/i)[0].trim();
       urls.push(`${base}?track_name=${enc(q.title)}&artist_name=${enc(q.artist)}`);
+      if (primary && primary.toLowerCase() !== q.artist.toLowerCase()) {
+        urls.push(`${base}?q=${enc(primary + ' ' + cleanTitle)}`);
+      }
       urls.push(`${base}?q=${enc(q.artist + ' ' + q.title)}`);
       urls.push(`${base}?track_name=${enc(cleanTitle)}`);
     } else {
